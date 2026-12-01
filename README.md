@@ -10,6 +10,7 @@
 - Position: Associate Software Developer
 - Location: Ho Chi Minh City, Vietnam
 - Duration: Jul 2024 — Present
+- Technologies: C#, SQL Server
 - Responsibilities:
     - Developed and maintained a health and wellness platform using C#, and SQL Server.
 
@@ -19,6 +20,7 @@
 - Position: Software Developer
 - Location: Toronto, Ontario, Canada
 - Duration: Jun 2023 — May 2024
+- Technologies: React, JavaScript, Node.js, Express, MongoDB, AWS Cognito
 - Responsibilities:
     - Developed and optimized a feedback platform using React, JavaScript, Node.js, Express, and MongoDB.
     - Conducted a comprehensive overhaul, enhancing the codebase, database schema, and code styling.
@@ -31,6 +33,7 @@
 - Position: Backend Software Developer
 - Location: Toronto, Ontario, Canada
 - Duration: Jan 2023 — Apr 2023
+- Technologies: JavaScript, Node.js, Express, MySQL, Google Cloud Platform, Stripe, Firebase
 - Responsibilities:
     - Designed and implemented the API and database for a nanny and daycare booking system.
     - Integrated the backend with a React frontend, ensuring a seamless user experience.
@@ -43,6 +46,7 @@
 - Position: Software Developer
 - Location: Ho Chi Minh City, Vietnam
 - Duration: Feb 2019 — May 2019
+- Technologies: PHP, Laravel, Yii, Ruby, Ruby on Rails
 - Responsibilities:
     - Resolved daily error tickets, developed new software features, and supported team members.
     - Developed, modified, integrated, and tested code for websites and web applications.
