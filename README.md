@@ -63,8 +63,8 @@ Before that, I built full-stack web applications with React, Node.js and Express
 ## Featured projects
 
 - [portfolio](https://github.com/95tuanle/portfolio): my website, generated from my GitHub profile and this README with Next.js, TypeScript, Tailwind CSS and Bun
-- JoinIn: event management app in TypeScript ([frontend](https://github.com/95tuanle/joinin-fe), [backend](https://github.com/95tuanle/joinin-be))
-- Bugzapper: Bell Geekfest Hackathon 2023 entry in React and Express ([frontend](https://github.com/95tuanle/bugzapper-fe), [backend](https://github.com/95tuanle/bugzapper-be))
+- JoinIn: event management app in TypeScript ([frontend](https://github.com/95tuanle/joinin-fe), [backend](https://github.com/95tuanle/joinin-be), [demo](https://joinin-fe.vercel.app))
+- Service Master: home renovation booking app with customer, provider and admin roles, built with React and TypeScript ([frontend](https://github.com/95tuanle/service-master-react), [demo](https://service-master-react-fe.web.app))
 
 ## Skills
 
