@@ -1,6 +1,12 @@
-## Contact Information
+# Hi, I'm Tuan 👋
 
-[+84 90 1840095](tel:+84901840095)
+[Portfolio](https://nguyenanhtuanle.com) · [LinkedIn](https://linkedin.com/in/95tuanle) · [LeetCode](https://leetcode.com/u/95tuanle)
+
+## About
+
+Software developer at WebMD Health Services in Ho Chi Minh City, working on data integrations, SQL Server, single sign-on and C# web applications.
+
+Before that, I built full-stack web applications with React, Node.js and Express for startups in Toronto.
 
 ## Experience
 
@@ -10,8 +16,13 @@
 - Position: Associate Software Developer
 - Location: Ho Chi Minh City, Vietnam
 - Duration: Jul 2024 — Present
+- Technologies: C#, .NET, T-SQL, SQL Server, XML, XSLT, SAML, PowerShell
 - Responsibilities:
-    - Developed and maintained a health and wellness platform using C#, and SQL Server.
+    - Build and maintain T-SQL data feeds that exchange eligibility and rewards data with partner systems.
+    - Set up imports for lab, biometric and rewards data.
+    - Implement and troubleshoot SAML single sign-on between client identity providers and the platform.
+    - Customize client sites in C#, and verify changes in development and test before release.
+    - Write PowerShell scripts and AI-assisted workflows that automate code checks and ticket research.
 
 ### KnowQuest
 
@@ -19,10 +30,11 @@
 - Position: Software Developer
 - Location: Toronto, Ontario, Canada
 - Duration: Jun 2023 — May 2024
+- Technologies: React, JavaScript, Node.js, Express, MongoDB, AWS Cognito
 - Responsibilities:
-    - Developed and optimized a feedback platform using React, JavaScript, Node.js, Express, and MongoDB.
-    - Conducted a comprehensive overhaul, enhancing the codebase, database schema, and code styling.
-    - Improved integration between frontend, backend, and database components.
+    - Developed and optimized a feedback platform across the frontend, backend and database.
+    - Overhauled the codebase, database schema and code style.
+    - Improved integration between the frontend, backend and database.
     - Planned and implemented AWS Cognito for enhanced security.
 
 ### My Little Tribe
@@ -31,11 +43,11 @@
 - Position: Backend Software Developer
 - Location: Toronto, Ontario, Canada
 - Duration: Jan 2023 — Apr 2023
+- Technologies: JavaScript, Node.js, Express, MySQL, Stripe, Firebase, Google Cloud Platform
 - Responsibilities:
-    - Designed and implemented the API and database for a nanny and daycare booking system.
-    - Integrated the backend with a React frontend, ensuring a seamless user experience.
-    - Deployed and managed the backend on Google Cloud Platform, ensuring scalability and high performance.
-    - Utilized JavaScript, Node.js, Express, MySQL, Stripe for payment processing, and Firebase for authentication.
+    - Designed and built the API and database for a nanny and daycare booking system.
+    - Integrated the backend with a React frontend, Stripe payments and Firebase authentication.
+    - Deployed and managed the backend on Google Cloud Platform.
 
 ### Vietlink
 
@@ -43,10 +55,23 @@
 - Position: Software Developer
 - Location: Ho Chi Minh City, Vietnam
 - Duration: Feb 2019 — May 2019
+- Technologies: PHP, Laravel, Yii, Ruby on Rails
 - Responsibilities:
-    - Resolved daily error tickets, developed new software features, and supported team members.
-    - Developed, modified, integrated, and tested code for websites and web applications.
-    - Utilized PHP (Laravel, Yii), Ruby (Ruby on Rails), and other technologies to maintain website functionality.
+    - Built, tested and maintained websites and web applications.
+    - Resolved daily error tickets and supported team members.
+
+## Featured projects
+
+- [portfolio](https://github.com/95tuanle/portfolio): my website, generated from my GitHub profile and this README with Next.js, TypeScript, Tailwind CSS and Bun
+- JoinIn: event management app in TypeScript ([frontend](https://github.com/95tuanle/joinin-fe), [backend](https://github.com/95tuanle/joinin-be))
+- Bugzapper: Bell Geekfest Hackathon 2023 entry in React and Express ([frontend](https://github.com/95tuanle/bugzapper-fe), [backend](https://github.com/95tuanle/bugzapper-be))
+
+## Skills
+
+- Languages: C#, T-SQL, TypeScript, JavaScript, PowerShell, PHP, Java, Swift
+- Web: .NET, React, Next.js, Node.js, Express, Laravel
+- Data: SQL Server, MySQL, MongoDB, XML, XSLT
+- Identity and cloud: SAML SSO, AWS Cognito, Firebase, Google Cloud Platform
 
 ## Education
 
@@ -64,8 +89,10 @@
 - Location: Ho Chi Minh City, Vietnam
 - Duration: Sep 2015 — May 2019
 
+## Contact Information
+
+[+84 90 1840095](tel:+84901840095)
+
 ## GitHub stats
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=95tuanle&layout=compact&show_icons=true&theme=transparent&langs_count=10&size_weight=0.5&count_weight=0.5)
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=95tuanle&show_icons=true&theme=transparent&include_all_commits=true)
-![GitHub Streak](https://github-readme-streak-stats-95tuanle.vercel.app/?user=95tuanle&theme=transparent)
