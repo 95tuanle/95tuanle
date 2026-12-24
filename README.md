@@ -52,7 +52,7 @@ Before that, I built full-stack web applications with React, Node.js and Express
 ### Vietlink
 
 - Company: [Vietlink](https://www.linkedin.com/company/vietlinkcompany/)
-- Position: Software Developer
+- Position: Software Developer Intern
 - Location: Ho Chi Minh City, Vietnam
 - Duration: Feb 2019 — May 2019
 - Technologies: PHP, Laravel, Yii, Ruby on Rails
